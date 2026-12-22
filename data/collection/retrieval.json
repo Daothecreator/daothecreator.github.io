@@ -1,0 +1,202 @@
+[
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11624496",
+    "retrieved": "2026-10-19T22:33:41.373103+00:00",
+    "origins": [
+      {
+        "file": "28_fido2-1.csv",
+        "record": "681c71c91ac0c04dea0632993ea4a234ca5fd9162308a98442374038d6de0527",
+        "row": 5
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11624496/fullTextXML",
+    "sha256": "59d4fea0824b9742f39ddb552ebebf9c50c5be21294108f44b4e418a48b34412"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11781123",
+    "retrieved": "2026-10-19T22:33:41.373611+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "7704416927f273ef37c1599c7fc4079609976886deabc7c18d199b449dbbde93",
+        "row": 758
+      },
+      {
+        "file": "premji_family.csv",
+        "record": "3e7c4c09aea0c3bab5972b1685c632744fecb8bde381f55218d3947e7e2250f6",
+        "row": 9
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11781123/fullTextXML",
+    "sha256": "08b362d14dc80b94250322ac621ccdcb046cb697c5b70f9a21b89258e4ed7a4c"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1241871",
+    "retrieved": "2026-10-19T22:33:41.374798+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "61ff245ba88765863c09607ad1ed1125953aee955e6a1b57c03adec8d9db15cb",
+        "row": 774
+      },
+      {
+        "file": "quandt_family.csv",
+        "record": "f5aab11b7b942331f10f957a887f85b71cf614ddb5739d569721798379b9ac0f",
+        "row": 9
+      }
+    ],
+    "status": "reuse-terms-needed",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1241871/fullTextXML"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3243631",
+    "retrieved": "2026-10-19T22:33:41.375910+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "97f4bdb7c355d0660f25b66e22a412efc05bf85f525c55b09f4646e8a62224b0",
+        "row": 510
+      },
+      {
+        "file": "kawai_family.csv",
+        "record": "75a361a13c42fe6be9fa5d8b4cad3961250c7001770d0a1fa2e55046d58729e9",
+        "row": 4
+      }
+    ],
+    "status": 500,
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3243631/fullTextXML"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529395",
+    "retrieved": "2026-10-19T22:33:41.544622+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "3f48c4b5ad2d26dfc7c1058f9307758ec5610d00f5a9bd1c127494575fb28d4a",
+        "row": 460
+      },
+      {
+        "file": "herz_family.csv",
+        "record": "7e0ea9e831746ad0282949486a0920e4f494c352b49f508d2cf33b9ab95e1d6d",
+        "row": 4
+      }
+    ],
+    "status": 500,
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3529395/fullTextXML"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4178422",
+    "retrieved": "2026-10-19T22:33:41.581411+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "b6ae8f175f3597d304417973d66371484b00fdc9e43fba3426dc62dfc693bf12",
+        "row": 854
+      },
+      {
+        "file": "slim_family.csv",
+        "record": "846a7ef811f9bea2851065f2ace2eb23f75f0ad63ef29694a4aeaaf2fc080307",
+        "row": 9
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4178422/fullTextXML",
+    "sha256": "2fa1817dd6d146e9d4c97825c73baf85fc46e2c19940720e7ba72cb4de2d1185"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386150",
+    "retrieved": "2026-10-19T22:33:41.641152+00:00",
+    "origins": [
+      {
+        "file": "al_amoudi_family.csv",
+        "record": "c2a9431301c97322c69bfe4586346671c9fac4411171e046cee5636f4dff7e76",
+        "row": 5
+      },
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "d7380a095dfb25461b2b0066ba256d5dbb0a1bd757af5341aca1332ba4b1eaa1",
+        "row": 22
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4386150/fullTextXML",
+    "sha256": "b18de585339ad0a285f56029fc17105ab0c2bc0c2379aa80abe61d7accbb779b"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612022",
+    "retrieved": "2026-10-19T22:33:41.696136+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "532a3c31f9af91f2f607dcbdb64a570996fe0f79bbd94f832f0d9da60e7298d7",
+        "row": 958
+      },
+      {
+        "file": "zhang_family.csv",
+        "record": "721611bfb863abe9c86ef2869d7f41b732a674c47f0889f4cfa9ce403fff3564",
+        "row": 1
+      }
+    ],
+    "status": 500,
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4612022/fullTextXML"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4776882",
+    "retrieved": "2026-10-19T22:33:41.773475+00:00",
+    "origins": [
+      {
+        "file": "al_sharqi_family.csv",
+        "record": "c467e46e5213adec7684fcce0df27620fc63cc4011b4898284f7410401713dce",
+        "row": 10
+      },
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "aaaf1041269e8622387216a02eb45df9044445f72c69c5b8896f372e6e8fbd41",
+        "row": 108
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4776882/fullTextXML",
+    "sha256": "9751d56d8f6dc32641cb1ecaa8648ee9d4fce74453c751d3201230c448a6fe94"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686105",
+    "retrieved": "2026-10-19T22:33:41.827128+00:00",
+    "origins": [
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "ada88ed78af63361b1e224eb67c20dd2b2a91f30f24fa6a6a1a87dfa31d8205a",
+        "row": 555
+      },
+      {
+        "file": "lee_samsung_family.csv",
+        "record": "7547bda982b20726a0b95d997a1cdbc8884e3b0780589a89938e685c6bb9917f",
+        "row": 9
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6686105/fullTextXML",
+    "sha256": "7ccf02f1b98b2a7c3bb9c499a24c63e9cb59f2b223f1006e762ca6f1e264e9ea"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8279821",
+    "retrieved": "2026-10-19T22:33:41.883997+00:00",
+    "origins": [
+      {
+        "file": "al_said_family.csv",
+        "record": "3f05a0924823eac268f395dda6661ebfe67d67c216316ed14f3def34b1a5fca5",
+        "row": 6
+      },
+      {
+        "file": "all_families_papers_2000_2026.csv",
+        "record": "db34a53023495beedd751fb72c421f329f8f583086461d87badf02a6dee17522",
+        "row": 91
+      }
+    ],
+    "status": "full-text-imported",
+    "resolvedUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8279821/fullTextXML",
+    "sha256": "c2696c7c040af2c7e6fbbf1ee720a6de32a873c3829cb364a53f524502ccfe99"
+  }
+]

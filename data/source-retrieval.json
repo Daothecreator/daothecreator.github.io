@@ -1,0 +1,445 @@
+[
+  {
+    "url": "https://opencorporates.com/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 5802
+      },
+      {
+        "file": "0.txt",
+        "line": 54
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html",
+    "sha256": "40c6b606b3661255e7d8f0923105098abe4d55ba5ccb67d04a6c7cbf89849abf"
+  },
+  {
+    "url": "https://www.home.cern/science/engineering/cryogenics-low-temperatures-high-performance",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6649
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 467
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html",
+    "sha256": "bd38a859355a23c4b355c1d2f3ced56401a5d4965191e6bfa7022be36ee7ec34"
+  },
+  {
+    "url": "https://information-technology.web.cern.ch/sites/default/files/CERNDataCentre_KeyInformation_July2022_V3.pdf",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6650
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 468
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "application/pdf",
+    "sha256": "de980a700ff4d2b30ea1b7ec64ec24e78cca966d899f19b231ca6527a4806592"
+  },
+  {
+    "url": "https://home.cern/news/news/computing/shaping-future-quantum-techniques-machine-learning-cern",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6651
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 469
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html",
+    "sha256": "aab43ef5211a5fd69b58e3a6c38c55ed9642e8263acb9ce26bba47fe7387c565"
+  },
+  {
+    "url": "http://houseofswitzerland.org/swissstories/economics/switzerland-become-secure-haven-worlds-data",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6655
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 473
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "b7f5a64a0de1cd992aee1e7c9636d895bd05df6d4d9224195448d6c22ea5abdc"
+  },
+  {
+    "url": "https://amberggroup.com/references/gotthard-base-tunnel",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6658
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 476
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "eae9a9f046a8cb57fff7a99b0f5bf5ddb2994eea82e5cf45db258fee08ec4c1c"
+  },
+  {
+    "url": "https://ambergengineering.com/gotthard-base-tunnel",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6659
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 477
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "9c56ec862672ce16468a9cbfebd21a8aa65ebc433a49bd1387621e4fd30e3066"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6660
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 478
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "b395b0005e7dd6b6b30a2c333e3bce141ff83023b38d7074e38273ef755fb844"
+  },
+  {
+    "url": "https://www.idquantique.com/id-quantique-and-mt-pelerin-start-testing-their-quantum-safe-digital-asset-custody-solution-in-geneva/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6663
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 481
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "e3fc72546341d2dd0caf6e5fd6b9088a345d362b50cea2be98745d50053c97e6"
+  },
+  {
+    "url": "https://www.mtpelerin.com/blog/presentation-of-the-quantum-vault-proof-of-concept",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6664
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 482
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html",
+    "sha256": "675f9630073d8df67dced9cef3f36e710cfde52e86ff3ce9a31f03ac9b7265d5"
+  },
+  {
+    "url": "https://dbgap.ncbi.nlm.nih.gov/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6668
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 486
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "2e8b4d0201defe81acac60fc5ba0519c0f685be5e1ccfafce9657f71b783ad27"
+  },
+  {
+    "url": "https://registry.opendata.aws/tag/genomic/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6669
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 487
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html",
+    "sha256": "ba99cb61061fe857c7fce54ee5cbc43b04869deee2e8b1c09d9d7a56364fda30"
+  },
+  {
+    "url": "https://www.socra.org/blog/clinicaltrials-registration-results-reporting/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6673
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 491
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "33d268699d517122617975a0be863e092f4e794e5341c42bcbd9e768878ee769"
+  },
+  {
+    "url": "https://senseaboutscience.org/alltrials/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6674
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 492
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "4a929ae6184a56908730c607bc11e9df481337ac53106e6a1813d5bc7d569a8c"
+  },
+  {
+    "url": "https://journals.stmjournals.com/tmet/article=2024/view=184006/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6679
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 497
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "0710fd2b1410b4757ffbdcf7b9f02f8be5acf412f41d0480d3be399a23f78f35"
+  },
+  {
+    "url": "https://www.kucoin.com/learn/crypto/what-is-arweave-ar-and-how-does-it-work",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6682
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 500
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "ad6a590ef6ff817a8c9160fa86d5040948505e783a693cd512edb6469cb800eb"
+  },
+  {
+    "url": "https://odown.com/blog/what-is-ipfs/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6683
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 501
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "28fd9745ee09efec102b6596120ff002cec41db1d18c2b68b734436392240bba"
+  },
+  {
+    "url": "https://docs.polygon.technology/tools/storage/ipfs/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6684
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 502
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "93b4924a3c3cc00cfaa6cbfc15d385e57c8da4b07c683527a052472ebbdef175"
+  },
+  {
+    "url": "https://www.gainesvillecoins.com/blog/swiss-central-bank-moved-its-gold-mystery",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6687
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 505
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "6698ac7b00b925e234e69b5ff5aaf93647a2c1b55e42af2a7788ab1aff36a6b6"
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11806985/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6688
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 506
+      }
+    ],
+    "retrieved": "2026-10-17T22:01:14.404835+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "6f375f5d2eb7b2135ff1dd79225d7bd0955afd14f66b1afc34fa31edc492cf78"
+  },
+  {
+    "url": "https://www.datacc.org/en/best-practices/reporting-negative-results/why-are-negative-results-still-six-feet-under/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6672
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 490
+      }
+    ],
+    "retrieved": "2026-10-17T22:45:17.080505+00:00",
+    "resolvedUrl": "https://www.datacc.org/en/sharing-your-results/reporting-negative-results/why-are-negative-results-still-six-feet-under/",
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "sha256": "dcd2f04e9fcfa591d9310a0954dce74d39453b397e00af465628a494c23857a1"
+  },
+  {
+    "url": "https://aleph.occrp.org/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 5796
+      },
+      {
+        "file": "0.txt",
+        "line": 48
+      }
+    ],
+    "retrieved": "2026-10-17T22:46:01.941363+00:00",
+    "resolvedUrl": "https://aleph.occrp.org/",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://www.weforum.org/stories/2017/10/this-bunker-in-the-swiss-mountains-is-keeping-bitcoin-safe/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6654
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 472
+      }
+    ],
+    "retrieved": "2026-10-17T22:46:01.941363+00:00",
+    "resolvedUrl": "https://www.weforum.org/stories/2017/10/this-bunker-in-the-swiss-mountains-is-keeping-bitcoin-safe/",
+    "status": 403,
+    "contentType": "text/html"
+  },
+  {
+    "url": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/accessing-data/dbgap",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6667
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 485
+      }
+    ],
+    "retrieved": "2026-10-17T22:46:01.941363+00:00",
+    "resolvedUrl": "https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/accessing-data/dbgap",
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://encyclopedia.pub/entry/31286",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6677
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 495
+      }
+    ],
+    "retrieved": "2026-10-17T22:46:01.941363+00:00",
+    "resolvedUrl": "https://encyclopedia.pub/entry/31286",
+    "status": 403,
+    "contentType": "text/html"
+  },
+  {
+    "url": "https://www.erdc.usace.army.mil/Media/News-Stories/Article/3348483/revisiting-cold-fusion-possibilities-for-clean-energy/",
+    "origins": [
+      {
+        "file": "0-2.txt",
+        "line": 6678
+      },
+      {
+        "file": "quantum_dead_mans_switch_verified_report.txt",
+        "line": 496
+      }
+    ],
+    "retrieved": "2026-10-17T22:46:01.941363+00:00",
+    "resolvedUrl": "https://www.erdc.usace.army.mil/Media/News-Stories/Article/3348483/revisiting-cold-fusion-possibilities-for-clean-energy/",
+    "status": 403,
+    "contentType": "text/html"
+  }
+]
